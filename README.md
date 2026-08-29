@@ -14,9 +14,10 @@ Compile the program using a C compiler and run the generated executable.
 gcc hello.c -o hello
 ./hello
 
-##Output
+## Output
 
 Hello, World!
 
-##Author
+## Author
+
 PS Varshitha
