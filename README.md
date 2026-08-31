@@ -21,3 +21,9 @@ Hello, World!
 ## Author
 
 PS Varshitha
+
+## Collaboration Log
+
+- **Pairing Partner:** Madhurin2006 (@madhurin2006)
+- **What we built:** Added a `greet()` function that greets a person by name.
+- **What I learned:** Live Share allows two people to edit and work on the same code in real time, while GitLens helps track who made each change.
